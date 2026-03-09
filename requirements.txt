@@ -1,0 +1,20 @@
+# ScreenWise — Python Dependencies
+# Install all with: pip install -r requirements.txt
+
+# ── Core ───────────────────────────────────────────────────────────────────
+keyboard          # Global hotkey listener (Ctrl+Shift+E)
+mss               # Fast screen capture
+Pillow            # Image handling + fallback screenshot
+
+# ── Vision Model (Offline AI) ──────────────────────────────────────────────
+moondream         # Preferred: lightweight vision model package (~900MB on first run)
+# Alternative if moondream fails:
+# transformers>=4.36.0
+# torch              (CPU version is fine: pip install torch --index-url https://download.pytorch.org/whl/cpu)
+
+# ── Text-to-Speech (Offline) ───────────────────────────────────────────────
+pyttsx3           # Uses Windows SAPI voices — no internet needed
+
+# ── Voice Trigger (Offline STT) ───────────────────────────────────────────
+vosk              # Offline speech recognition (~40MB model auto-downloaded)
+sounddevice       # Microphone input for voice detection
